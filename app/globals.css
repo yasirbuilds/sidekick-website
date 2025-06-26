@@ -54,6 +54,56 @@
     @apply border-border;
   }
   body {
-    @apply bg-brand-background text-foreground;
+    @apply bg-background text-foreground;
   }
+}
+
+/*  */
+
+@font-face {
+  font-family: "Oxygen-Bold";
+  src: url("/Fonts/Oxygen-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  font-family: "Oxygen-Bold", sans-serif !important;
+}
+
+@font-face {
+  font-family: "FKGroteskNeue-Regular";
+  src: url("/Fonts/FKGroteskNeue-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+.fk-reg {
+  font-family: "FKGroteskNeue-Regular", sans-serif !important;
+}
+
+/*  */
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+.no-scrollbar *::-webkit-scrollbar {
+  display: none;
+}
+*::-webkit-scrollbar-track {
+  background: #00000000;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #B5D7FF, #7045F3);
+  border-radius: 10px;
+}
+
+/*  */
+
+html {
+  scroll-behavior: smooth;
 }
