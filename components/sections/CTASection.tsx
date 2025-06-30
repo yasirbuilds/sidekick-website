@@ -14,11 +14,11 @@ export const CTASection = () => (
         Join thousands of traders already using Sidekick to gain unfair
         advantages in the crypto markets.
       </p>
-      <div className="mt-10 flex justify-center gap-4">
-        <button className="rounded-full px-12 py-3 border border-[#B5D7FF] bg-gradient-to-r from-[#21F5FE] via-[#37A1F9] to-[#7045F3]">
+      <div className="mt-10 flex md:justify-center gap-4">
+        <button className="rounded-full md:px-12 px-4 py-3 border border-[#B5D7FF] bg-gradient-to-r from-[#21F5FE] via-[#37A1F9] to-[#7045F3]">
           Discover More
         </button>
-        <button className="rounded-full px-12 py-3 border border-[#B5D7FF] text-[#B5D7FF]">
+        <button className="rounded-full md:px-12 px-4 py-3 border border-[#B5D7FF] text-[#B5D7FF]">
           Get Early Access
         </button>
       </div>

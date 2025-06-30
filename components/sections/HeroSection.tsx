@@ -14,10 +14,10 @@ export const HeroSection = () => (
         AI-powered insights.
       </p>
       <div className="mt-10 flex gap-4">
-        <button className="rounded-full px-12 py-3 border border-[#B5D7FF] bg-gradient-to-r from-[#21F5FE] via-[#37A1F9] to-[#7045F3]">
+        <button className="rounded-full md:px-12 px-4 py-3 border border-[#B5D7FF] bg-gradient-to-r from-[#21F5FE] via-[#37A1F9] to-[#7045F3]">
           Discover More
         </button>
-        <button className="rounded-full px-12 py-3 border border-[#B5D7FF]">
+        <button className="rounded-full md:px-12 px-4 py-3 border border-[#B5D7FF]">
           Get Early Access
         </button>
       </div>
